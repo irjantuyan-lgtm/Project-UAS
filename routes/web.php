@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\DestaControllers;
 use App\Http\Middleware\EnsureTeamMembership;
 use Illuminate\Support\Facades\Route;
 
@@ -12,5 +13,6 @@ Route::prefix('{current_team}')
     });
     
 Route::view('/adit', 'AditView');
+Route::get('/desta', [DestaControllers::class, 'index'])->name('desta');
 
 require __DIR__.'/settings.php';
