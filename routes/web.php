@@ -12,7 +12,7 @@ Route::prefix('{current_team}')
         Route::view('dashboard', 'dashboard')->name('dashboard');
     });
     
-Route::get('/desta', [DestaControllers::class, 'index'])->name('desta');
+Route::get('/adit', [DestaControllers::class, 'index'])->name('desta');
 Route::get('/desta', [DestaControllers::class, 'index'])->name('desta');
 
 require __DIR__.'/settings.php';
