@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>erlangga view
+    <title>erlangga viewclear
 
     <style>
         body {
