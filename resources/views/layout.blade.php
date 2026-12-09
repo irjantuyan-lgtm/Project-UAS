@@ -15,14 +15,12 @@
             min-height: 100vh;
         }
 
-        .brand-mark {
-            display: inline-grid;
-            width: 2rem;
-            height: 2rem;
-            place-items: center;
+        .brand-image {
+            width: 2.5rem;
+            height: 2.5rem;
             border-radius: .65rem;
-            background: rgba(255, 255, 255, .16);
-            font-weight: 700;
+            background: #fff;
+            object-fit: contain;
         }
 
         .navbar .nav-link {
@@ -50,7 +48,7 @@
 <nav class="navbar navbar-expand-lg navbar-dark bg-success shadow-sm sticky-top">
     <div class="container">
         <a class="navbar-brand d-flex align-items-center gap-2 fw-semibold" href="{{ route('user.index') }}">
-            <span class="brand-mark">E</span>
+            <img class="brand-image" src="{{ asset('images/logo-bank-sampah-hijau.png') }}" alt="Logo Bank Sampah Hijau">
             <span>EcoWaste <small class="d-block fw-normal text-white-50" style="font-size: .68rem; letter-spacing: .12em;">ADMIN PANEL</small></span>
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#adminNavigation" aria-controls="adminNavigation" aria-expanded="false" aria-label="Buka navigasi">

@@ -17,16 +17,10 @@
             border-radius: 1.25rem;
         }
 
-        .brand-mark {
-            display: inline-grid;
-            width: 3rem;
-            height: 3rem;
-            place-items: center;
-            border-radius: 1rem;
-            background: #198754;
-            color: #fff;
-            font-size: 1.35rem;
-            font-weight: 700;
+        .login-logo {
+            width: 6rem;
+            height: 6rem;
+            object-fit: contain;
         }
     </style>
 </head>
@@ -35,7 +29,7 @@
     <div class="card login-card shadow-lg mx-auto">
         <div class="card-body p-4 p-md-5">
             <div class="text-center mb-4">
-                <span class="brand-mark mb-3">E</span>
+                <img class="login-logo mb-3" src="{{ asset('images/logo-bank-sampah-hijau.png') }}" alt="Logo Bank Sampah Hijau">
                 <h1 class="h3 fw-bold mb-1">EcoWaste</h1>
                 <p class="text-secondary mb-0">Masuk ke panel administrator</p>
             </div>

@@ -9,7 +9,10 @@
 <body>
 <nav class="navbar navbar-dark bg-success mb-4">
     <div class="container justify-content-start gap-3">
-        <span class="navbar-brand">Admin EcoWaste</span>
+        <a class="navbar-brand d-flex align-items-center gap-2" href="{{ route('user.index') }}">
+            <img src="{{ asset('images/logo-bank-sampah-hijau.png') }}" alt="Logo Bank Sampah Hijau" width="36" height="36" class="rounded bg-white object-fit-contain">
+            <span>Admin EcoWaste</span>
+        </a>
         <a class="nav-link text-white" href="{{ route('user.index') }}">Nasabah & pengguna</a>
         <a class="nav-link text-white" href="{{ route('kategori.index') }}">Jenis sampah</a>
         <a class="nav-link text-white" href="{{ route('produk.index') }}">Harga & stok</a>
