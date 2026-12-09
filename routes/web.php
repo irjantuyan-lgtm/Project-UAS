@@ -19,7 +19,6 @@ Route::middleware(AdminAuth::class)->group(function () {
     Route::resource('kategori', KategoriController::class)->except('show')->parameters(['kategori' => 'kategori']);
     Route::resource('produk', ProdukController::class)->except('show');
 });
-
 Route::get('/adit', [AditController::class, 'index'])->name('adit');
 Route::get('/desta', [DestaControllers::class, 'index'])->name('desta');
 

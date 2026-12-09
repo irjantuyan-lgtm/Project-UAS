@@ -103,6 +103,8 @@ it('creates products and prevents deleting a category that is still in use', fun
     ])->assertRedirect(route('kategori.index'));
 
     $kategori = Kategori::query()->where('nama_kategori', 'Plastik')->firstOrFail();
+    $this->get(route('kategori.index'))->assertOk();
+    $this->get(route('kategori.create'))->assertOk();
     $this->get(route('produk.create'))->assertOk();
 
     $this->post(route('produk.store'), [

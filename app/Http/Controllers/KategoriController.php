@@ -12,14 +12,14 @@ class KategoriController extends Controller
 {
     public function index(): View
     {
-        return view('kategori.index', [
+        return view('AdminEco.kategori.IndexView', [
             'data' => Kategori::query()->orderBy('nama_kategori')->get(),
         ]);
     }
 
     public function create(): View
     {
-        return view('kategori.form', ['item' => new Kategori]);
+        return view('AdminEco.kategori.FormView', ['item' => new Kategori]);
     }
 
     public function store(Request $request): RedirectResponse
@@ -31,7 +31,7 @@ class KategoriController extends Controller
 
     public function edit(Kategori $kategori): View
     {
-        return view('kategori.form', ['item' => $kategori]);
+        return view('AdminEco.kategori.FormView', ['item' => $kategori]);
     }
 
     public function update(Request $request, Kategori $kategori): RedirectResponse

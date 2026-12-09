@@ -13,14 +13,14 @@ class ProdukController extends Controller
 {
     public function index(): View
     {
-        return view('produk.index', [
+        return view('AdminEco.produk.IndexView', [
             'data' => Produk::query()->with('kategori')->orderBy('nama_produk')->get(),
         ]);
     }
 
     public function create(): View
     {
-        return view('produk.form', [
+        return view('AdminEco.produk.FormView', [
             'item' => new Produk,
             'kategori' => Kategori::query()->orderBy('nama_kategori')->get(),
         ]);
@@ -35,7 +35,7 @@ class ProdukController extends Controller
 
     public function edit(Produk $produk): View
     {
-        return view('produk.form', [
+        return view('AdminEco.produk.FormView', [
             'item' => $produk,
             'kategori' => Kategori::query()->orderBy('nama_kategori')->get(),
         ]);
